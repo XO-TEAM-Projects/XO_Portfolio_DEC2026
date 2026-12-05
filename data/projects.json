@@ -1,0 +1,101 @@
+
+{
+  "projects": [
+    
+    {
+    "id": "xo-workshop",
+    "name": "XO Workshops",
+    "shortDescription": "A practical technology learning platform designed to prepare students for the job market through hands-on training, real-world projects, and industry-focused workshops.",
+
+    "image": "../images/projescts/xoworkshops.png",
+
+    "description": "XO Workshops is an educational and professional development initiative by XO For Software, designed to bridge the gap between academic learning and real-world industry requirements. The platform provides students and aspiring professionals with practical technical training, interactive workshops, and hands-on learning experiences that simulate real workplace environments. Through specialized learning paths, collaborative projects, and industry-oriented activities, participants develop the technical and professional skills needed to advance their careers.",
+
+    "overview": "Built around the philosophy of Learn, Practice, Build, XO Workshops focuses on transforming theoretical knowledge into practical experience. Participants engage in real-world tasks, develop portfolio-ready projects, collaborate in team-based learning environments, and gain exposure to professional software development workflows. The initiative also extends its learning opportunities through specialized training programs, university collaborations, student ambassador initiatives, and partnerships with industry experts.",
+
+    "features": [
+        "Practical, Industry-Oriented Technical Training",
+        "Specialized Technology Learning Paths",
+        "Hands-On Projects and Real-World Tasks",
+        "Collaborative and Team-Based Learning",
+        "Portfolio-Ready Project Development",
+        "Interactive Technical Workshops",
+        "Student Ambassador and University Initiatives",
+        "Industry Collaboration and Professional Development",
+        "Specialized Cybersecurity Learning Opportunities"
+    ],
+
+    "learningTracks": [
+        "Front-End Development (React)",
+        "Back-End Development (ASP.NET / ASP.NET MVC)",
+        "Mobile Development (Flutter & Dart)",
+        "UI/UX Design (Figma)",
+        "Cybersecurity (Specialized Training)"
+    ],
+
+    "technologies": [
+        "React",
+        "PHP",
+        "SQL"
+    ],
+
+    "gallery": [
+        "../images/projescts/xoworkshop/2.png",
+        "../images/projescts/xoworkshop/3.png"
+    ],
+
+    "projectUrl": "https://xoworkshops.com/"
+    },
+
+    {
+    "id": "xo-work-versus",
+    "name": "XO Work Versus",
+    "shortDescription": "An immersive 3D business simulation  Application that recreates the real-world business environment through interactive virtual experiences.",
+    "image": "images/projescts/xoworkversus/XOWorkVersus.png",
+    "description": "XO Work Versus is an innovative 3D virtual business simulation platform designed to recreate the real-world business environment in an interactive digital world. The application allows users to explore a virtual business ecosystem, establish and manage virtual companies, and experience different aspects of professional and business interactions. By combining immersive 3D environments with interactive experiences, the platform transforms traditional business concepts into an engaging virtual experience.",
+    "overview": "The project aims to provide a virtual representation of the business world where individuals and organizations can experience how companies operate, interact, and grow within a shared digital environment. It combines a 3D virtual world application with a web-based management platform, creating an integrated ecosystem for business simulation, company management, and interactive digital experiences.",
+    "features": [
+        "Immersive 3D Virtual Business World",
+        "Interactive Business Environment",
+        "Virtual Company Creation",
+        "Company Management and Operations",
+        "Real-World Business Simulation",
+        "Interactive Business Experiences",
+        "Web-Based Management Platform"
+    ],
+    "technologies": [
+        "Unity",
+        "Blender",
+        "Flutter",
+        "ASP.NET Core",
+        "SQL",
+        "Postman"
+    ],
+    "gallery": [],
+    "projectUrl": "https://www.instagram.com/"
+    } ,
+    {
+    "id": "sanker",
+    "name": "Sanker",
+    "shortDescription": "A digital platform connecting customers with restaurants and coffee shops through exclusive discounts, special offers, and promotional rewards.",
+    "image": "images/projescts/sanker/sankerlogo.png",
+    "description": "Sanker is a digital marketing and discovery platform that brings restaurants and coffee shops together in one place, making it easier for customers to explore new destinations and enjoy exclusive discounts, special offers, and gifts. The platform also provides participating businesses with promotional services that help increase their digital visibility, attract new customers, encourage visits, and boost sales.",
+    "overview": "Sanker aims to create a mutually beneficial connection between customers and local businesses. Customers can discover participating restaurants and coffee shops and enjoy special benefits when visiting them, while business owners gain access to promotional opportunities that strengthen their online presence and help grow their customer base. The platform operates through subscription-based partnerships with participating establishments.",
+    "features": [
+        "Restaurant and Coffee Shop Discovery",
+        "Exclusive Discounts and Special Offers",
+        "Customer Gifts and Promotional Rewards",
+        "Digital Marketing and Business Promotion",
+        "Increased Online Visibility",
+        "Customer Attraction and Engagement",
+        "Subscription-Based Business Partnerships"
+    ],
+    "technologies": [
+        "Add Technology",
+        "Add Technology"
+    ],
+    "gallery": [],
+    "projectUrl": "https://www.instagram.com/sanker_xo/"
+    }
+  ]
+}

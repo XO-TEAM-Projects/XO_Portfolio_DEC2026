@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XO Nexus | XO for Software</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/event.css">
+</head>
+
+<body>
+
+<nav class="main-nav">
+
+    <div class="logo">
+        <img src="images/xologo.png" alt="XO Logo">
+        <p>XO for Software</p>
+    </div>
+
+    <div class="nav_links" id="navLinks">
+
+        <div class="mobile-menu-header">
+            <span>Menu</span>
+            <button id="closeMenu" class="close-menu" aria-label="Close menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#achievements">Achievements</a></li>
+            <li><a href="event.html">Events</a></li>
+        </ul>
+
+        <a href="tel:+962788678126" id="nav_cta">Contact us</a>
+
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+    </button>
+
+</nav>
+
+<div class="nav-overlay" id="navOverlay"></div>
+
+
+<main>
+
+    <!-- 01. HERO -->
+    <section class="about-hero" id="eventHero">
+        <div class="about-hero-content">
+            <span class="hero-label" id="heroLabel">XO EVENT</span>
+            <h1><span id="heroTitle">Welcome to</span> <span class="highlight" id="heroHighlight">XO Nexus</span></h1>
+            <p id="heroText"></p>
+            <ul class="ev-info" id="heroInfo"></ul>
+            <a href="#overview" class="hero-button">
+                <span id="heroButton">Explore the Event</span>
+                <i class="fa-solid fa-arrow-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <p class="ev-error" id="loadError" hidden></p>
+
+    <!-- 02. VISION, MISSION, RESULTS -->
+    <section class="ev-section ev-alt" id="overview">
+        <div class="section-heading" data-heading="overview">
+            <span></span>
+            <h2></h2>
+            <p></p>
+        </div>
+        <div class="vision-grid" id="overviewCards"></div>
+        <div class="ev-container">
+            <h3 class="ev-subtitle" id="resultsTitle"></h3>
+            <div class="ev-stats" id="stats"></div>
+            <ul class="ev-checks" id="outcomes"></ul>
+        </div>
+    </section>
+
+    <!-- 03. SESSIONS -->
+    <section class="ev-section" id="sessions">
+        <div class="section-heading" data-heading="sessions">
+            <span></span>
+            <h2></h2>
+            <p></p>
+        </div>
+        <div class="ev-slider" aria-roledescription="carousel">
+            <button class="ev-arrow ev-prev" id="sessionPrev" aria-label="Previous session">&#8249;</button>
+            <article class="ev-session" id="sessionBox" aria-live="polite">
+                <div class="ev-session-image" id="sessionImage"></div>
+                <div class="ev-session-content">
+                    <span class="card-label" id="sessionTag"></span>
+                    <h3 id="sessionTitle"></h3>
+                    <p id="sessionDescription"></p>
+                    <div class="ev-meta">
+                        <span><i class="fa-solid fa-microphone"></i> <span id="sessionSpeaker"></span></span>
+                        <span id="sessionTimeWrap"><i class="fa-solid fa-clock"></i> <span id="sessionTime"></span></span>
+                    </div>
+                    <span class="ev-counter" id="sessionCounter"></span>
+                </div>
+            </article>
+            <button class="ev-arrow ev-next" id="sessionNext" aria-label="Next session">&#8250;</button>
+        </div>
+        <div class="ev-dots" id="sessionDots"></div>
+    </section>
+
+    <!-- 04. HONORING -->
+    <section class="ev-section ev-alt" id="honoring">
+        <div class="section-heading" data-heading="honoring">
+            <span></span>
+            <h2></h2>
+            <p></p>
+        </div>
+        <div class="ev-tabs" id="honorTabs"></div>
+        <div class="ev-container">
+            <div class="ev-slider" aria-roledescription="carousel">
+                <button class="ev-arrow ev-prev" id="memberPrev" aria-label="Previous honoree">&#8249;</button>
+                <article class="ev-session" id="memberBox" aria-live="polite">
+                    <div class="ev-session-image" id="memberImage"></div>
+                    <div class="ev-session-content">
+                        <span class="card-label" id="memberTag"></span>
+                        <h3 id="memberTitle"></h3>
+                        <p id="memberDescription"></p>
+                        <span class="ev-counter" id="memberCounter"></span>
+                    </div>
+                </article>
+                <button class="ev-arrow ev-next" id="memberNext" aria-label="Next honoree">&#8250;</button>
+            </div>
+            <div class="ev-dots" id="memberDots"></div>
+        </div>
+    </section>
+
+    <!-- 05. PROJECT LAUNCH -->
+    <section class="ev-section ev-glow" id="launch">
+        <div class="ev-container ev-split">
+            <div class="ev-split-text">
+                <span class="section-label" id="projectLabel"></span>
+                <h2 id="projectTitle"></h2>
+                <p id="projectText"></p>
+                <div class="ev-features" id="projectFeatures"></div>
+                <a class="ev-button" id="projectLink" href="#"></a>
+            </div>
+            <div class="ev-split-image" id="projectImage"></div>
+        </div>
+    </section>
+
+    <!-- 06. PANEL DISCUSSION -->
+    <section class="ev-section" id="panel">
+        <div class="section-heading" data-heading="panel">
+            <span></span>
+            <h2></h2>
+            <p></p>
+        </div>
+        <div class="ev-container">
+            <p class="ev-topic" id="panelTopic"></p>
+            <div class="ev-slider" aria-roledescription="carousel">
+                <button class="ev-arrow ev-prev" id="talkPrev" aria-label="Previous speaker">&#8249;</button>
+                <article class="ev-session" id="talkBox" aria-live="polite">
+                    <div class="ev-session-image" id="talkImage"></div>
+                    <div class="ev-session-content">
+                        <span class="card-label" id="talkTag"></span>
+                        <h3 id="talkTitle"></h3>
+                        <p id="talkDescription"></p>
+                    <div class="ev-meta">
+                        <span><i class="fa-solid fa-user"></i> <span id="talkSpeaker"></span></span>
+                    </div>
+                        <span class="ev-counter" id="talkCounter"></span>
+                    </div>
+                </article>
+                <button class="ev-arrow ev-next" id="talkNext" aria-label="Next speaker">&#8250;</button>
+            </div>
+            <div class="ev-dots" id="talkDots"></div>
+            <h3 class="ev-subtitle" id="galleryTitle"></h3>
+            <div class="ev-gallery" id="gallery"></div>
+        </div>
+    </section>
+
+    <!-- 07. BOOTHS -->
+    <section class="ev-section ev-alt" id="booths">
+        <div class="section-heading" data-heading="booths">
+            <span></span>
+            <h2></h2>
+            <p></p>
+        </div>
+        <div class="ev-container ev-booths" id="boothList"></div>
+    </section>
+
+    <!-- CALL TO ACTION -->
+    <section class="about-cta">
+        <span id="ctaLabel"></span>
+        <h2 id="ctaTitle"></h2>
+        <p id="ctaText"></p>
+        <a id="ctaLink" href="tel:+962788678126"></a>
+    </section>
+
+</main>
+
+
+<!-- POPUP: booth talk / gallery photo -->
+<dialog class="ev-modal" id="modal" aria-label="Details">
+    <button class="ev-modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <div id="modalBody"></div>
+</dialog>
+
+
+<footer class="xo-footer">
+
+    <div class="footer-container">
+
+        <!-- COLUMN 1: BRAND & CONTACT -->
+        <div class="footer-brand">
+
+            <a href="index.html" class="footer-logo">
+                <img src="images/xologo.png" alt="XO Logo">
+            </a>
+
+            <a href="mailto:xoforsoftware@gmail.com" class="footer-contact">
+                <i class="fas fa-envelope"></i>
+                info@xoforsoftware.com
+            </a>
+
+            <a href="tel:+962788678126" class="footer-contact">
+                <i class="fas fa-phone"></i>
+                +962788678126
+            </a>
+
+        </div>
+
+
+        <!-- COLUMN 2: LINKS -->
+        <div class="footer-links">
+
+            <h3>Links</h3>
+
+            <a href="about.html">About</a>
+            <a href="index.html#services">Our Services</a>
+            <a href="index.html#ourteam">Our Team</a>
+            <a href="https://xoworkshops.com/">XO Workshop</a>
+
+        </div>
+
+
+        <!-- COLUMN 3: SOCIAL PROFILES -->
+        <div class="footer-social">
+
+            <h3>Social Profiles</h3>
+
+            <div class="social-icons">
+
+                <a href="https://www.facebook.com/p/XO-for-Software-61583128169044/" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.linkedin.com/company/xoforsoftware" aria-label="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+
+                <a href="https://www.instagram.com/xo_software?utm_source=ig_web_button_share_sheet&dlrf=ZDNlZDc0MzIxNw==" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>© 2026 <span>XO for Software.</span> All rights reserved.</p>
+    </div>
+
+</footer>
+
+<script src="js/nav.js"></script>
+<script src="js/event.js"></script>
+
+</body>
+</html>

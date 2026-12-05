@@ -1,0 +1,409 @@
+{
+  "hero": {
+    "label": "XO EVENT",
+    "title": "Welcome to",
+    "highlight": "XO Nexus",
+   "text": "XO Nexus is an annual technology event by XO For Software, designed to bring people together around technology, innovation, and digital transformation. It creates a space for meaningful discussions, knowledge sharing, and exploring how emerging technologies are shaping our future.",
+   "button":"know more",
+   "image": "images/hero.png",
+    "info": [
+      {
+        "icon": "fa-solid fa-calendar-days",
+        "text": "7 November 2026"
+      },
+      {
+        "icon": "fa-solid fa-location-dot",
+        "text": "The ARC"
+      },
+      {
+        "icon": "fa-solid fa-clock",
+        "text": "10:00 AM – 8:00 PM"
+      }
+    ]
+  },
+  "overview": {
+"label": "ABOUT THE EVENT",
+"title": "Vision & Mission",
+"text": "Connecting emerging talent with the technology industry and shaping a stronger tech community.",
+"cards": [
+  {
+    "icon": "fa-solid fa-eye",
+    "label": "OUR VISION",
+    "title": "Connecting Talent with Industry",
+    "text": "To become a leading platform in Jordan connecting emerging talent with technology companies and industry leaders."
+  },
+  {
+    "icon": "fa-solid fa-bullseye",
+    "label": "OUR MISSION",
+    "title": "Bridge, Empower & Inspire",
+    "text": "To bring students, developers, entrepreneurs, and companies together through inspiring sessions, networking, and opportunities for growth."
+  }
+],
+  
+    "resultsTitle": "Event Results",
+    "stats": [
+          {
+          "value": "180",
+            "label": "Attendees"
+          },
+          {
+            "value": "40+",
+            "label": "Training & Job Opportunities"
+          },
+          {
+            "value": "21",
+            "label": "Participating Companies"
+          },
+          {
+            "value": "1M+",
+            "label": "Estimated Views"
+          }
+    ],
+    "outcomes": [
+     
+    ]
+  },
+  "sessions": {
+    "label": "WHAT WE LEARNED",
+    "title": "Event Sessions",
+    "text": "Use the arrows to move between sessions.",
+    "items": [
+      {
+        "image": "../images/xonexus2026/futuren.png",
+        "tag": "SESSION 01",
+        "title": "Future Skills, Real Success",
+        "description": "A session about the skills the future job market needs and how to turn them into real success.",
+        "speaker": "Nasam AlRawashdeh",
+        "time": ""
+      },
+      {
+        "image": "../images/xonexus2026/yahia.png",
+        "tag": "SESSION 02",
+        "title": "The Future of Security Intelligence",
+        "description": "A look at where security intelligence is heading and what it means for people working in tech.",
+        "speaker": "Yahia Ahmed",
+        "time": ""
+      },
+      {
+        "image": "../images/xonexus2026/razan.png",
+        "tag": "SESSION 03",
+        "title": "From Learning to Leading",
+        "description": "How to move from the learning stage to taking initiative and leading in your field.",
+        "speaker": "Razan Esmaeil",
+        "time": ""
+      },
+      {
+        "image": "../images/xonexus2026/data.png",
+        "tag": "SESSION 04",
+        "title": "Beyond Data: Turning Insights into Impact",
+        "description": "How to go past collecting data and use insights to create a real impact.",
+        "speaker": "Abdallah Abu Alayun",
+        "time": ""
+      },
+      {
+        "image": "../images/xonexus2026/basima.png",
+        "tag": "SESSION 05",
+        "title": "The Mindset of a Problem Solver",
+        "description": "The way of thinking that helps you understand problems and build practical solutions.",
+        "speaker": "Dr. Basima Elshqeirat",
+        "time": ""
+      }
+    ]
+  },
+  "honoring": {
+    "label": "APPRECIATION",
+    "title": "Honoring Our Partners in Success",
+    "text": "Thank you to everyone who made XO Nexus possible.",
+    "categories": [
+      {
+        "title": "XO Team",
+        "items": [
+            {
+            "image": "../images/xonexus2026/yousef.png",
+            "tag": "EVENT COORDINATOR TEAM",
+            "title": "Yousef Alawer",
+            "description": "Honoring Yousef Alawer from the XO Nexus Event Coordinator Team for the effort that helped make the event a success."
+          },
+         
+          {
+            "image": "../images/xonexus2026/leen.png",
+            "tag": "EVENT MANAGERS",
+            "title": "Leen Kilani",
+            "description": "Honoring Leen Kilani from the XO Nexus Event Managers for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/enas.png",
+            "tag": "DESIGN TEAM LEADER",
+            "title": "Enas Al-Thaher",
+            "description": "Honoring Enas Al-Thaher from the XO Nexus Social Media Team for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/jude.png",
+            "tag": "SOCIAL MEDIA TEAM",
+            "title": "Jude Naimat",
+            "description": "Honoring Jude Naimat from the XO Nexus Social Media Team for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/majd.png",
+            "tag": "SOCIAL MEDIA TEAM",
+            "title": "Majd Al-Sarawe",
+            "description": "Honoring Majd Al-Sarawe from the XO Nexus Social Media Team for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/nada.png",
+            "tag": "SOCIAL MEDIA TEAM",
+            "title": "Nada Bataineh",
+            "description": "Honoring Nada Bataineh from the XO Nexus Social Media Team for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/noor.png",
+            "tag": "PHOTOGRAPHY TEAM",
+            "title": "Noor Bataineh",
+            "description": "Honoring Noor Bataineh from the XO Nexus Photography Team for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/malak.JPG",
+            "tag": "PHOTOGRAPHY TEAM",
+            "title": "Malak Abdallah",
+            "description": "Honoring Malak Abdallah from the XO Nexus Photography Team for the effort that helped make the event a success."
+          },
+         
+          {
+            "image": "../images/xonexus2026/maryam.JPG",
+            "tag": "PHOTOGRAPHY TEAM",
+            "title": "Maryam Al-Qudah",
+            "description": "Honoring Maryam Al-Qudah from the XO Nexus Photography Team for the effort that helped make the event a success."
+          },
+         
+          {
+            "image": "../images/xonexus2026/shahed.png",
+            "tag": "PUBLIC RELATIONS TEAM",
+            "title": "Shahed Qudah",
+            "description": "Honoring Shahed Qudah from the XO Nexus Public Relations Team for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/nora.png",
+            "tag": "PUBLIC RELATIONS TEAM",
+            "title": "Noora Al-Najjar",
+            "description": "Honoring Noora Al-Najjar from the XO Nexus Public Relations Team for the effort that helped make the event a success."
+          },
+         
+          {
+            "image": "../images/xonexus2026/sarashatat.png",
+            "tag": "EVENT MANAGEMENT TEAM",
+            "title": "Sara Shatat",
+            "description": "Honoring Sara Shatat from the XO Nexus Event Management Team for the effort that helped make the event a success."
+          },
+         
+          {
+            "image": "../images/xonexus2026/omer.png",
+            "tag": "EVENT COORDINATOR TEAM",
+            "title": "Omar Mahrouq",
+            "description": "Honoring Omar Mahrouq from the XO Nexus Event Coordinator Team for the effort that helped make the event a success."
+          },
+          {
+            "image": "../images/xonexus2026/yousef.png",
+            "tag": "EVENT COORDINATOR TEAM",
+            "title": "Yousef Alawer",
+            "description": "Honoring Yousef Alawer from the XO Nexus Event Coordinator Team for the effort that helped make the event a success."
+          }
+        ]
+      },
+     
+     
+      {
+        "title": "Speakers",
+        "items": [
+          {
+            "image": "../images/xonexus2026/zain.png",
+            "tag": "SPEAKER",
+            "title": "Zain Alobeidieh",
+            "description": "Honoring Zain Alobeidieh for speaking at XO Nexus and sharing knowledge with the attendees."
+          },
+          {
+            "image": "../images/xonexus2026/wesam.png",
+            "tag": "SPEAKER",
+            "title": "Wessam Sweiss",
+            "description": "Honoring Wessam Sweiss for speaking at XO Nexus and sharing knowledge with the attendees."
+          },
+          {
+            "image": "../images/xonexus2026/salah.png",
+            "tag": "SPEAKER",
+            "title": "Salah Alnaiemat",
+            "description": "Honoring Salah Alnaiemat for speaking at XO Nexus and sharing knowledge with the attendees."
+          },
+          {
+            "image": "../images/xonexus2026/futuren.png",
+            "tag": "SPEAKER",
+            "title": "Nasam AlRawashdeh",
+            "description": "Honoring Nasam AlRawashdeh for speaking at XO Nexus and sharing knowledge with the attendees."
+          },
+          {
+            "image": "../images/xonexus2026/drmohamad.png",
+            "tag": "SPEAKER",
+            "title": "Mohammad Abushariah",
+            "description": "Honoring Mohammad Abushariah for speaking at XO Nexus and sharing knowledge with the attendees."
+          },
+          {
+            "image": "../images/xonexus2026/go.png",
+            "tag": "SPEAKER",
+            "title": "Mohammad Douglas",
+            "description": "Honoring Mohammad Douglas for speaking at XO Nexus and sharing knowledge with the attendees."
+          },
+          {
+            "image": "../images/xonexus2026/data.png",
+            "tag": "SPEAKER",
+            "title": "Abdallah Abu Alayun",
+            "description": "Honoring Abdallah Abu Alayun for speaking at XO Nexus and sharing knowledge with the attendees."
+          }
+        ]
+      },
+      {
+        "title": "Content Creators",
+        "items": [
+          {
+            "image": "../images/xonexus2026/zaid.JPG",
+            "tag": "CONTENT CREATOR",
+            "title": "Zaid Okkeh",
+            "description": "Honoring Zaid Okkeh for taking part in XO Nexus as a content creator."
+          }
+         
+        ]
+      }
+    ]
+  },
+  "project": {
+    "label": "NEW LAUNCH",
+    "title": "XO Work Versus",
+    "text": "At XO Nexus, our CEO Hashem Shatat launched XO Work Versus: a new kind of application that simulates the business environment in a 3D virtual world, where you can create your own company and turn it into a real one at any time.",
+    "image": "../images/xonexus2026/xowork.png",
+    "features": [
+      {
+        "icon": "fa-solid fa-cube",
+        "title": "3D Virtual World",
+        "text": "A business environment you can experience in three dimensions."
+      },
+      {
+        "icon": "fa-solid fa-building",
+        "title": "Create Your Company",
+        "text": "Build your own company inside the virtual world."
+      },
+      {
+        "icon": "fa-solid fa-rocket",
+        "title": "Make It Real",
+        "text": "Turn your virtual company into a real one at any time."
+      }
+    ],
+    "link": {
+      "text": "Contact Us About the Project",
+      "url": "mailto:xoforsoftware@gmail.com"
+    }
+  },
+  "panel": {
+    "label": "OPEN CONVERSATION",
+    "title": "Panel Discussion",
+    "text": "A discussion exploring how digital transformation and artificial intelligence are reshaping the job market, career opportunities, and the skills of tomorrow.",
+    "topic": "[Digital Transformation & AI: The Future of Work]",
+    "speakers": [
+       {
+        "image": "../images/xonexus2026/panelenas.png",
+        "tag": "PANEL HOST",
+        "title": "Enas Althaher ",
+        "speaker": "XO Nexus Design Team led",
+        "description": "Between Opportunity and Organizational Readiness:Exploring the benefits of digital transformation in improving operational efficiency and workflow, while highlighting how an organization's readiness and ability to adapt determine its success. Without proper preparation, digital transformation can become a challenge rather than an advantage."
+      },
+       {
+        "image": "../images/xonexus2026/wesam.png",
+        "tag": "PANELIST",
+        "title": "Wessam Sweiss",
+        "speaker": "Speaker",
+        "description": "Digital Awareness & Technology Risks:  Highlighting the risks of limited digital awareness and technological knowledge, and how a lack of understanding can expose individuals and organizations to security threats, misuse, and potential harm."
+      },
+      {
+        "image": "../images/xonexus2026/j.png",
+        "tag": "MODERATOR",
+        "title": "Jude Naimat",
+        "speaker": "XO Nexus Social Media Team",
+        "description": "Discussion Moderation & Digital Transformatio:Led the discussion by engaging the speakers with thoughtful questions and highlighting how digital transformation is part of our everyday lives, making it possible for us to connect, communicate, and come together for this conversation today."
+      },
+     
+      {
+        "image": "../images/Ashivements/events/omerspeaker.png",
+        "tag": "PANELIST",
+        "title": "Omar Mahrouq",
+        "speaker": "XO Nexus Event Coordinator",
+        "description": "[AI Agents: Building the Future of Work:Exploring how AI can become a powerful opportunity to build fully integrated AI-driven workflows, where intelligent agents automate tasks, improve work quality, and increase productivity and efficiency.]"
+      },
+     
+      {
+        "image": "../images/xonexus2026/panelsalah.png",
+        "tag": "PANELIST",
+        "title": "Salah Alnaiemat",
+        "speaker": "Speaker",
+        "description": "Digital Transformation in Our Everyday Lives:Highlighting how digital transformation has become part of our daily lives through platforms such as Sanad, simplifying government services and everyday transactions while making them faster and more accessible."
+      }
+    ],
+    "galleryTitle": "Moments From the Discussion",
+    "gallery": [
+      {
+        "image": "../images/xonexus2026/panel1.png",
+        "caption": "XO Nexus panel discussion"
+      },
+      {
+        "image": "../images/xonexus2026/panel2.png",
+        "caption": "XO Nexus panel discussion"
+      },
+      {
+        "image": "../images/xonexus2026/panelenas.png",
+        "caption": "XO Nexus panel discussion"
+      },
+      {
+        "image": "../images/Ashivements/events/omerspeaker.png",
+        "caption": "XO Nexus panel discussion"
+      },
+      {
+        "image": "../images/xonexus2026/j.png",
+        "caption": "XO Nexus panel discussion"
+      }
+      
+    ]
+  },
+  "booths": {
+    "label": "MEET THE COMPANIES",
+    "title": "Booths & Company Talks",
+    "text": "Select a booth to read what was discussed.",
+    "items": [
+     
+     
+      {
+        "image": "../images/xonexus2026/tm.jpeg",
+        "company": "Tamatem",
+        "summary": "Technical Partner at XO Nexus",
+        "talk": " ",
+        "highlights": []
+      },
+      {
+        "image": "../images/xonexus2026/trofx.png",
+        "company": "Trofyx",
+        "summary": "Technical Partner at XO Nexus",
+        "talk": "",
+        "highlights": []
+      },
+       {
+        "image": "../images/xonexus2026/boothgo.jpeg",
+        "company": "cirrusgo",
+        "summary": "Technical Partner at XO Nexus",
+        "talk": "",
+        "highlights": []
+      }
+
+    ]
+  },
+  "cta": {
+    "label": "STAY CONNECTED",
+    "title": "Be Part of the Next XO Event",
+    "text": "Follow XO for Software or contact us to join, speak or sponsor.",
+    "button": "Contact Us",
+    "url": "tel:+962788678126"
+  }
+}

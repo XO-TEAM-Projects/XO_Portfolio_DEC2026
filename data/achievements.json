@@ -1,0 +1,173 @@
+{
+  "achievements": [
+   {
+        "id": "nasa-space-apps-2026",
+        "title": "NASA Space Apps Challenge 2026",
+        "description": "Provided technical support for NASA Space Apps Challenge 2026 by developing a dedicated judging platform to simplify the evaluation process. Hashem Shatat served as Head of the Judging Committee, while XO For Software delivered preparation workshops to help participants get ready for the competition.",
+        "date": "2026-11-14",
+        "image": "../images/Ashivements/events/teamnasa2026.png"
+    },
+    {
+        "id": "xo-nexus-2026",
+        "title": "XO NEXUS 2026",
+        "description": "Organized XO NEXUS 2026, bringing together around 180 attendees, industry experts, and technology companies. The event connected students and graduates with potential employers and created training and employment opportunities for 40 participants.",
+        "date": "2026-11-07",
+        "image": "../images/Ashivements/events/XONEXUS.png"
+        },
+    
+     {
+        "id": "pixel-site-2026",
+        "title": "Pixel Site 2026 – Judging & Workshops",
+        "description": "Participated as judges in the Pixel Site 2026 competition and delivered a series of diverse workshops, reaching over 150 attendees.",
+        "date": "2026-10-06",
+        "image": "../images/Ashivements/events/pixelsite2026.jpeg"
+    },
+    {
+        "id": "hayat-tv-interview",
+        "title": "XO NEXUS 2026 – Hayat TV Interview",
+        "description": "Appeared on Hayat TV to introduce XO NEXUS 2026, highlighting the event's goals, planned activities, and the training and career opportunities it aimed to provide for students and graduates.",
+        "date": "2026-11-04",
+        "image": "../images/Ashivements/events/hayattv.jpeg"
+    },
+    {
+        "id": "ieee-day-balqa-2026",
+        "title": "IEEE Day – Al-Balqa Applied University",
+        "description": "Participated in IEEE Day at Al-Balqa Applied University through a dedicated booth to introduce XO For Software, showcase its services, and connect with students. XO was also recognized and honored for its participation.",
+        "date": "2026-11-10",
+        "image": "../images/Ashivements/events/ieeeday.jpeg"
+        },
+    {
+        "id": "the-vision-wave-2026",
+        "title": "The Vision Wave – GDG HTU",
+        "description": "Represented XO For Software at The Vision Wave through a dedicated booth, showcasing the company's services, connecting with attendees, and introducing students to XO's work in technology and innovation.",
+        "date": "2026-08-13",
+        "image": "../images/Ashivements/events/wave.png"
+        } ,
+        {
+        "id": "sme-x-ai-2025",
+        "title": "SME X AI Conference 2025",
+        "description": "Represented XO For Software at the SME X AI Conference 2025, engaging with industry professionals, exchanging knowledge, and exploring opportunities in artificial intelligence and entrepreneurship.",
+        "date": "2025-11-25",
+        "image": "../images/Ashivements/events/smex_ai_conference.jpg"
+        } ,
+        {
+        "id": "success-story-university-of-jordan-2026",
+        "title": "Success Story – University of Jordan 2026/2027",
+        "description": "Invited by the University of Jordan to share a success story with incoming students, highlighting the journey, experiences, and achievements of XO For Software and inspiring students at the beginning of their academic journey.",
+        "date": "2026-11-08",
+        "image": "../images/Ashivements/events/story.jpeg"
+        },
+        {
+            "id": "professions-of-the-future-forum-2026",
+            "title": "The Professions of the Future Forum",
+            "description": "Invited by the Future Skills Fund as CEO of XO For Software to participate in discussions on future workforce needs, skills development, and collaboration between the private sector and educational institutions to expand training and employment opportunities for young people.",
+            "date": "2026-11-25",
+            "image": "../images/Ashivements/events/futurehashem.jpeg"
+            },
+            {
+        "id": "ana-osarec-2026",
+        "title": "Ana Osarec Competition 2026 – 1st Place",
+        "description": "Secured 1st place in the Central Region at the Ana Osarec Competition 2026, recognizing the team's innovation and project development.",
+        "date": "2026-05-06",
+        "image": "../images/Ashivements/comp/anaasharek.jpeg"
+        },
+        {
+        "id": "pixelsite-2025",
+        "title": "PixelSite Competition 2025 – 1st Place",
+        "description": "Achieved 1st place nationwide in the PixelSite Competition 2025, recognizing the team's creativity, innovation, and web development skills.",
+        "date": "2025-10-01",
+        "image": "../images/Ashivements/comp/pixelsite2025.HEIC"
+        },
+        {
+        "id": "fintech-competition-2025",
+        "title": "FinTech Competition 2025 – 3rd Place",
+        "description": "Achieved 3rd place in the FinTech Competition 2025, showcasing the team's technical skills and innovative approach to financial technology solutions.",
+        "date": "2025-7-19",
+        "image": "../images/Ashivements/comp/fintec.jpg"
+        },
+        {
+        "id": "nasa-space-apps-2025",
+        "title": "NASA Space Apps Challenge 2025 – 3rd Place",
+        "description": "Secured 3rd place in the NASA Space Apps Challenge 2025 in Amman, recognizing the team's creativity and ability to develop innovative solutions to real-world challenges.",
+        "date": "2025-10-04",
+        "image": "../images/Ashivements/comp/nasa2025.jpeg"
+        },
+        {
+        "id": "nasa-space-apps-2024",
+        "title": "NASA Space Apps Challenge 2024 – 3rd Place",
+        "description": "Achieved 3rd place in the NASA Space Apps Challenge 2024 in Amman, demonstrating the team's innovation, collaboration, and problem-solving skills.",
+        "date": "2024-10",
+        "image": "../images/Ashivements/comp/nasa2024.png"
+        },
+        {
+            "id": "full-stack-workshop-university-of-jordan-2026",
+            "title": "Full Stack Development Workshop – University of Jordan",
+            "description": "Delivered a hands-on Full Stack Development workshop at the University of Jordan, introducing over 100 students to essential web development technologies through practical training.",
+            "date": "2026-05-03",
+            "image": "../images/Ashivements/events/juworkshop.jpeg"
+            },
+            {
+            "id": "ai-workshop-shoman-2026",
+            "title": "AI Workshop – Shoman Library",
+            "description": "Delivered an interactive AI workshop in collaboration with Shoman Library at its Ashrafieh branch, introducing participants to artificial intelligence concepts and applications.",
+            "date": "2026-01-21",
+            "image": "../images/Ashivements/events/ai_workshop_shoman.jpeg"
+            },
+            {
+            "id": "career-job-market-workshop-2026",
+            "title": "Career & Job Market Workshop",
+            "description": "Delivered a workshop introducing participants to career opportunities, job market expectations, and the essential skills needed to prepare for professional life.",
+            "date": "2026-02-01",
+            "image": "../images/Ashivements/events/career_workshop.jpeg"
+            },
+            {
+            "id": "job-fair-2026",
+            "title": "JOB FAIR 2026",
+            "description": "Represented XO For Software at JOB FAIR 2026, connecting with students and graduates and showcasing the company's services and vision. XO was also recognized by Green Circle as one of Jordan's top startups.",
+            "date": "2026-06-22",
+            "image": "../images/Ashivements/events/job_fair_2026.png"
+            },
+            {
+            "id": "al-himma-tv-interview-2025",
+            "title": "XO for Software CEO Featured on Al-Himma TV",
+            "description": "Hashem Shatat, CEO of XO For Software, appeared on Al-Himma TV's 'This Is My Achievement' program, sharing the company's journey from an initial idea to an innovative software company in Jordan and beyond.",
+            "date": "2025-11-01",
+            "image": "../images/Ashivements/events/tv.jpg"
+            },
+              {
+            "id": "web-development-workshop-aess-ieee-2025",
+            "title": "Web Development Workshop – AESS IEEE",
+            "description": "Delivered a web development workshop in collaboration with AESS IEEE, introducing participants to HTML, CSS, and JavaScript through practical learning sessions. Participants also received certificates upon completion.",
+            "date": "2025-07-28",
+            "image": "../images/Ashivements/events/assec.png"
+            },
+            {
+            "id": "xo-official-company-launch-2025",
+            "title": "XO For Software – Official Company Launch",
+            "description": "Marked a major milestone in XO's journey by officially becoming a registered technology company on November 1, 2025, turning the team's vision into a formal business focused on software development and technology solutions.",
+            "date": "2025-11-01",
+            "image": "../images/Ashivements/companyteamphoto.jpeg"
+            },
+            {
+            "id": "xo-workshops-launch-and-celebration-2026",
+            "title": "XO Workshops – Platform Launch & Appreciation Ceremony",
+            "description": "Celebrated the success of XO Workshops and launched the official learning platform. The event included practical workshops and recognized the instructors, ambassadors, and team members whose contributions made the program a success.",
+            "date": "2026-07-25",
+            "image": "../images/Ashivements/events/xoworkshop.png"
+            },
+            {
+                "id": "orange-digital-solutions-hackathon-2026",
+                "title": "4th Place – Orange Digital Solutions Hackathon",
+                "description": "Secured 4th place among 115 participating projects in Orange Jordan's Digital Solutions Hackathon, developing innovative solutions to empower people with disabilities in the tourism sector.",
+                "date": "2025-12-03",
+                "image": "../images/Ashivements/comp/orange.jpg"
+                },
+                {
+                "id": "green-circle-partnership",
+                "title": "Strategic Partnership – Green Circle",
+                "description": "Signed a collaboration agreement with Green Circle for Cybersecurity to introduce specialized cybersecurity training through the XO Workshops platform, expanding practical learning opportunities for aspiring cybersecurity professionals.",
+                "date": "2026-09-20",
+                "image": "../images/Ashivements/green.png"
+                }
+  ]
+}

@@ -1,0 +1,1188 @@
+{
+  "defaultProfile": "hashem",
+  "profiles": {
+    "hashem": {
+      "teamLabel": "XO Team Member",
+      "name": "Hashem Shatat",
+      "role": "CEO & Founder at XO for software",
+      "bio": "Hashem Shatat is the Founder & CEO of XO and a Full Stack Software Engineer passionate about technology, innovation, and entrepreneurship. Experienced in leading technical teams, developing innovative digital solutions, and transforming ideas into impactful products.",
+      "photo": "images/member_xo/hashem.png",
+      "email": "hashemtthat@gmail.com",
+      "linkedin": "https://www.linkedin.com/in/hashem-s-559796331?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "education": [
+        {
+          "institution": "The University of Jordan",
+          "degree": "Computer Science",
+          "period": "2023 – 2027",
+          "details": ""
+        }
+      ],
+      "projects": [
+        {
+          "title": "MindHaven-Mental healthcare",
+          "description": "Developed the web and mobile applications for MindHaven, a mental health platform connecting patients and healthcare professionals.",
+          "image": "images/projescts/mindhaven.png"
+        },
+        {
+          "title": "LEVIN– Space Biology Research",
+          "description": "Developed the mobile and web applications for LEVIN, a space biology research project, winning 3rd place at NASA Space Apps Challenge 2025.",
+          "image": "images/projescts/levin.jpg"
+        },
+         {
+          "title": "Jordan Agriculture.",
+          "description": "Developed a web platform showcasing Jordan’s crop data to promote agricultural investment, winning 1st place in the PixelSite Competition.",
+          "image": "images/projescts/jordanagricultural.jpeg"
+        },
+         {
+          "title": "Say2Bay – Voice-Enabled Shopping Platform",
+          "description": "Developed the web platform for Say2Bay, enabling people with disabilities to shop using voice commands for a more accessible shopping experience.",
+          "image": "images/projescts/say2bay.png"
+        },
+        {
+          "title": "News Mobile App",
+          "description": "Developed a mobile news application providing users with easy access to the latest news and updates.",
+          "image": "images/projescts/newsproject.jpeg"
+        },
+         {
+          "title": "Master Chief – Restaurant Management App",
+          "description": "Developed the mobile application for Master Chief, a restaurant platform offering users an easy and convenient food ordering experience.",
+          "image": "images/projescts/mastercheif.jpeg"
+        }
+      ],
+      "events": [
+        {
+          "name": "XO Nexus 2026",
+          "description": "Moderated and spoke at XO Nexus, an event connecting companies with students to create training and career opportunities. Presented XO’s journey and new project, guided the event program, and hosted the recognition ceremony.",
+          "role": "Event Moderator & Speaker",
+          "date": "7/NOV/2026",
+          "image": "../images/Ashivements/events/hashemspeacker.PNG"
+        },
+         {
+          "name": "TV Interview – Al Hayat TV",
+          "description": "Appeared in a televised interview on Al Hayat TV to discuss XO Nexus and its role in connecting university students and graduates with the job market through professional networking, training opportunities, and employment pathways for both students and graduates.",
+          "role": "TV Interview Guest · XO Nexus Representative",
+          "date": "5/NOV/2026",
+          "image": "../images/Ashivements/events/hayattv.jpeg"
+        },
+        {
+          "name": "PixelSite Competition 2026 – Judge",
+          "description": "Served as a judge across the first, second, and final stages of PixelSite 2026, evaluating participants’ projects and assessing their creativity, design quality, and technical implementation.",
+          "role": "Judge",
+          "date": "2026",
+          "image": "../images/Ashivements/events/pixelsitejudge.jpeg"
+        },
+        {
+          "name": "NASA Space Apps Challenge 2026",
+          "description": "Led the judging process for the Amman and Aqaba events, provided technical support, delivered a live presentation workshop, and introduced the event on stage as a speaker.",
+          "role": "Head of Judging & Technical Support",
+          "date": "2026",
+          "image": "../images/Ashivements/events/nasa2026.jpeg"
+        }
+        ,
+        {
+          "name": "Success Story – University of Jordan 2026/2027",
+          "description": "Invited to share a personal success story and academic journey with incoming students at the University of Jordan, inspiring them through experiences and achievements within the faculty.",
+          "role": "Guest Speaker",
+          "date": "8/NOV/2026",
+          "image": "../images/Ashivements/events/story.jpeg"
+        },
+        {
+          "name":"The Professions of the Future Forum",
+          "description":"Attended by special invitation from the Future Skills Fund as CEO of XO for Software, participating in discussions on future workforce needs, skills financing, and strengthening collaboration between the private sector and educational institutions to create better training and employment opportunities for young people.",
+          "role":"Invited Guest · CEO of XO for Software",
+          "date":"25/NOV/2026",
+          "image":"../images/Ashivements/events/futurehashem.jpeg"
+        },
+        {
+          "name": "Full Stack Developer Workshop – University of Jordan",
+          "description": "Delivered a three-week Full Stack Development workshop at the University of Jordan, providing hands-on training and introducing students to core web development technologies. The workshop attracted over 100 student participants.",
+          "role": "Workshop Instructor · Full Stack Development",
+          "date": "3–14/MAY/2026",
+          "image": "../images/Ashivements/events/juworkshop.jpeg"
+        },
+        {
+          "name": "The Vision Wave – GDG HTU",
+          "description": "Represented XO for Software through a dedicated booth, showcasing the company and engaging with attendees interested in technology and innovation.",
+          "role": "Company Representative · Booth Representative",
+          "date": "2026",
+          "image": "../images/Ashivements/events/wave.png"
+        },
+        {
+          "name": "AI Workshop – Shoman Library",
+          "description": "Delivered an AI workshop in collaboration with Shoman Library at its Ashrafieh branch, introducing participants to AI concepts through an interactive learning experience.",
+          "role": "Workshop Instructor ",
+          "date": "jan/2026",
+          "image": "../images/Ashivements/events/ai_workshop_shoman.jpeg"
+        },
+        {
+          "name": "Career & Job Market Workshop",
+          "description": "Delivered a workshop exploring the job market, career opportunities, and the skills needed to prepare for professional life.",
+          "role": "Workshop Instructor",
+          "date": "Feb/2026",
+          "image": "../images/Ashivements/events/career_workshop.jpeg"
+        },
+        {
+          "name": "JOB FAIR 2026",
+          "description": "Represented XO for Software at JOB FAIR 2026, connecting with students and graduates, showcasing the company's vision in software and innovation, and engaging with emerging tech talent. The company was honored by Green Circle as one of Jordan's top startups.",
+          "role": "Booth Representative · XO for Software Representative",
+          "date": "2026",
+          "image": "../images/Ashivements/events/job_fair_2026.png"
+        },
+        {
+          "name": "SME X AI Conference 2025",
+          "description": "Participated in the SME X AI Conference 2025, connecting with industry professionals, exchanging insights, and exploring opportunities in AI and entrepreneurship.",
+          "role": "Conference Participant · XO for Software Representative",
+          "date": "2025",
+          "image": "../images/Ashivements/events/smex_ai_conference.jpg"
+        }
+      ],
+      "competitions": [
+         {
+          "name": "NASA Space Apps Challenge 2025 – Amman | 3rd Place",
+          "description": "Achieved 3rd place in the NASA Space Apps Challenge 2025, recognizing innovation and technical excellence in developing a creative solution to a real-world challenge.",
+          "result": "Participant · 2024",
+          "image":"../images/Ashivements/comp/nasa2025.jpeg"
+        },
+        {
+          "name": "PixelSite Competition 2025 – Jordan | 1st Place",
+          "description": "Achieved 1st place nationwide in the PixelSite Competition 2025, recognizing outstanding innovation and web development skills.",
+          "result": "Participant · 2025",
+           "image":"../images/Ashivements/comp/pixelsite2025.HEIC"
+        },
+        {
+          "name": "Ana Osarec Competition 2026 –Central Region|  1st Place ",
+          "description": "Achieved 1st place in the Central Region at the Ana Osarec Competition 2026, recognizing the team's innovation and project development efforts.",
+          "result": "2026",
+          "image":"../images/Ashivements/comp/anaasharek.jpeg"
+        },
+        {
+          "name": "NASA Space Apps Challenge 2024-Amman | 3rd Place",
+          "description": "Achieved 3rd place in the NASA Space Apps Challenge 2024, recognizing innovation and technical excellence in developing a creative solution to a real-world challenge.",
+          "result": "Participant · 2024",
+          "image":"../images/Ashivements/comp/nasa2024.png"
+        },
+        {
+          "name": "FinTech Competition – 3rd Place",
+          "description": "Achieved 3rd place in the FinTech competition, recognizing innovation and technical skills in financial technology solutions.",
+          "result": "Participant · 2025",
+          "image":"../images/Ashivements/comp/fintec.jpg"
+        }
+      ],
+      "certifications": [
+       {
+      "name": "AI Week – Video Agent Workshop",
+      "issuer": "AI Week",
+      "year": "2025",
+      "description": "Successfully completed a hands-on workshop focused on exploring and building AI-powered video agents.",
+      "image": "images/cratification/hashem/aiweek.png"
+    },
+      {
+          "name": "Full Stack Development Workshop Instructor",
+          "issuer": "University of Jordan",
+          "year": "2026",
+          "description": "Delivered an in-person Full Stack Development workshop at the University of Jordan, providing practical web development training to over 100 students.",
+          "image": "images/cratification/hashem/webinstructor.jpeg"
+        },
+    {
+      "name": "Fintech Rally 2025 – Certificate of Participation",
+      "issuer": "The University of Jordan",
+      "year": "2025",
+      "description": "Recognized for participating in the 2025 Fintech Rally University Edition and contributing to an innovative fintech experience.",
+      "image": "images/cratification/hashem/fentech2025.png"
+    },
+    {
+      "name": "Certificate of Appreciation",
+      "issuer": "Google Developer Group",
+      "year": "2024",
+      "description": "Recognized for valuable contributions, dedication, and active involvement in supporting the Google Developer Group community.",
+      "image": "images/cratification/hashem/googledevloper.png"
+    },
+    {
+      "name": "AI for Beginners",
+      "issuer": "HP LIFE",
+      "year": "2025",
+      "description": "Successfully completed the AI for Beginners course, gaining foundational knowledge of artificial intelligence and its practical applications.",
+      "image": "images/cratification/hashem/hpaiforbeginners.png"
+    },
+    {
+      "name": "IEEE Certificate of Appreciation",
+      "issuer": "IEEE",
+      "year": "2025",
+      "description": "Recognized for contributions, dedication, and valuable involvement in IEEE-related activities and initiatives.",
+      "image": "images/cratification/hashem/ieeeujintrotocarerfeiled.png"
+    },
+    {
+      "name": "Galactic Problem Solver – NASA Space Apps Challenge",
+      "issuer": "NASA Space Apps Challenge",
+      "year": "2024",
+      "description": "Recognized as a Galactic Problem Solver for participating in the global NASA Space Apps Challenge and contributing to innovative solutions for real-world challenges.",
+      "image": "images/cratification/hashem/nasa2024.png"
+    },
+    {
+      "name": "NASA Space Apps Challenge – Amman",
+      "issuer": "NASA Space Apps Challenge",
+      "year": "2024",
+      "description": "Awarded a certificate of participation in recognition of dedication, hard work, and contribution to the NASA Space Apps Challenge Amman 2024.",
+      "image": "images/cratification/hashem/nasa2024h.png"
+    },
+    {
+      "name": "Galactic Problem Solver – NASA Space Apps Challenge",
+      "issuer": "NASA Space Apps Challenge",
+      "year": "2025",
+      "description": "Recognized as a Galactic Problem Solver for outstanding participation and innovative contributions to the 2025 NASA Space Apps Challenge.",
+      "image": "images/cratification/hashem/nasa2025.png"
+    }
+        
+      ]
+    },
+    "Enas": {
+      "teamLabel": "Head of Front End",
+      "name": "Enas ALthaher",
+      "role": "Head of Front End",
+      "bio": "Head of Front-End Development at XO For Software, UI/UX Designer, and Full-Stack Developer specializing in ASP.NET. Passionate about product building and creating user-centered digital experiences. Also a Web Design Trainer, delivering practical training and mentoring aspiring designers to become skilled and confident Web Designers.",
+      "photo": "images/member_xo/enas.png",
+      "email": "enasalthaher91@gmail.com",
+      "linkedin":"https://www.linkedin.com/in/enas-althaher-1651042b7/",
+      "education": [
+        {
+          "institution": "The University of Jordan",
+          "degree": "Computer Science",
+          "period": "2023 – 2027"
+        }
+      ],
+      "projects": [
+         {
+          "title": "MindHaven-Mental healthcare",
+          "description": "Designed the UI/UX and developed the front-end interfaces for MindHaven, creating intuitive and user-friendly digital experiences for a mental health platform.",
+          "image": "../images/projescts/mindhavenapp.png"
+        },
+         {
+          "title": "Jordan Agriculture.",
+          "description": "Developed a web platform showcasing Jordan’s crop data to promote agricultural investment, winning 1st place in the PixelSite Competition.",
+          "image": "images/projescts/jordanagricultural.jpeg"
+        },
+         {
+          "title": "Libroloob – Online Library & Research Community",
+           "description":"A digital platform for book borrowing, reader communities, and academic research. Responsible for website development.",
+          "image": "images/projescts/libro.png"
+        },
+         {
+          "title": "LoopX – Student Career Development App",
+          "description": "A mobile app connecting university students with the job market through innovative, practical training opportunities. Responsible for UI/UX design and mobile app development.",
+          "image": "images/projescts/loopx.png"
+        },
+         {
+          "title": "Talabak – AI-Powered Citizen Feedback Platform",
+          "description": "An AI-powered platform for analyzing citizen feedback and generating actionable insights. Responsible for UI/UX design. 1st Place – Ana Usharek Competition 2026.",
+          "image": "images/projescts/talabk.png"
+        },
+         {
+          "title": "My Accessible Journey",
+          "description": "An interactive tourism platform helping people with disabilities plan accessible trips across Jordan through personalized itineraries, 3D destination previews, and AI-powered assistance. Responsible for UX/UI design and web development. 4th Place – Orange Hackathon 2025.",
+          "image": "images/projescts/myaccessible.png"
+        },
+         {
+          "title": "Company Flow – Company Directory Platform",
+          "description": "A web platform showcasing companies in Jordan and their business information. Responsible for UI/UX design and front-end development.",
+          "image": "images/projescts/companyflow.png"
+        },
+        {
+          "title": "SANKER ",
+          "description": "A platform connecting restaurants and cafés, offering users exclusive discounts and special deals. Responsible for UI/UX design and front-end development.",
+          "image": "../images/projescts/sanker2.png"
+        },
+        {
+          "title": "SkyCue – Weather Prediction Platform",
+          "description": "A weather prediction platform using NASA data to forecast weather conditions. Responsible for web development.",
+          "image": "../images/projescts/skycue.png"
+        } ,
+        {
+          "title": "XO Training – Training Registration Website",
+          "description": "A registration website designed to showcase training programs and simplify the enrollment process. Responsible for UI/UX design.",
+          "image": "../images/projescts/xotraining.jpg"
+        } 
+      
+      ],
+      "events": [
+          {
+          "name": "XO Nexus 2026",
+          "description": "Led the event’s visual identity as Design Team Leader, overseeing the creative direction and design of all branding materials, social media posts, and printed assets. Also hosted an engaging panel discussion on digital transformation and the impact of AI on the future of work and the job market.",
+          "role": "Design Team Leader · Panel Host ",
+          "date": "7/NOV/2026",
+          "image": "../images/Ashivements/events/enasspeaker.png"
+        },
+        {
+          "name": "PixelSite Competition 2026 – Judge",
+          "description": "Served as a judge across the first,and second stages of PixelSite 2026, evaluating participants’ projects and assessing their creativity, design quality, and technical implementation.",
+          "role": "Judge",
+          "date": "2026",
+          "image": "../images/Ashivements/events/pixelsite2026.jpeg"
+        },
+        {
+          "name": "NASA Space Apps Challenge 2026",
+          "description": "Provided technical support and guidance to participants throughout the NASA Space Apps Challenge in Amman and Aqaba. Additionally, delivered an online UI/UX design workshop focused on designing intuitive, accessible, and user-centered interfaces.",
+          "role": " Technical Support ,UI/UX Workshop Instructor",
+          "date": "2026",
+          "image": "../images/Ashivements/events/teamnasa2026.png"
+        },
+        {
+          "name": "Full Stack Developer Workshop Instructor– University of Jordan",
+          "description": "Delivered a three-week Full Stack Development workshop at the University of Jordan, providing hands-on training and introducing students to core web development technologies. The workshop attracted over 100 student participants.",
+          "role": "Workshop Instructor · Full Stack Development",
+          "date": "3–14/MAY/2026",
+          "image": "../images/Ashivements/events/juworkshop.jpeg"
+        },
+        {
+          "name": "IEEE Day – Al-Balqa Applied University",
+          "description": "Represented XO for Software at the company booth, engaging with students, introducing XO’s services and programs, and highlighting training, internship, and career opportunities.",
+          "role": "Company Representative · Booth Representative",
+          "date": "2026",
+          "image": "../images/Ashivements/events/ieeeday.jpeg"
+        },
+        {
+          "name": "The Vision Wave – GDG HTU",
+          "description": "Represented XO for Software through a dedicated booth, showcasing the company and engaging with attendees interested in technology and innovation.",
+          "role": "Company Representative · Booth Representative",
+          "date": "2026",
+          "image": "../images/Ashivements/events/wave.png"
+        }
+      ],
+      "competitions": [
+          {
+          "name": "PixelSite Competition 2025 – Jordan | 1st Place",
+          "description": "Achieved 1st place nationwide in the PixelSite Competition 2025, recognizing outstanding innovation and web development skills.",
+          "result": "Participant · 2025",
+           "image":"../images/Ashivements/comp/pixelsite2025.HEIC"
+        },
+        {
+          "name": "Ana Osarec Competition 2026 –Central Region|  1st Place ",
+          "description": "Achieved 1st place in the Central Region at the Ana Osarec Competition 2026, recognizing the team's innovation and project development efforts.",
+          "result": "2026",
+          "image":"../images/Ashivements/comp/anaasharek.jpeg"
+        }
+      ],
+      "certifications": [
+       
+        {
+          "name": "Full Stack Development Workshop Instructor",
+          "issuer": "University of Jordan",
+          "year": "2026",
+          "description": "Delivered an in-person Full Stack Development workshop at the University of Jordan, providing practical web development training to over 100 students.",
+          "image": "images/cratification/enas/webinstructor.jpeg"
+        },
+        {
+          "name": "UI/UX Design Instructor – XO Workshop Program",
+          "issuer": "XO for Software",
+          "year": "2026",
+          "description": "Delivered a 12-hour UI/UX Design workshop as part of the XO Workshop Program in June 2026, introducing participants to user-centered design principles and practical interface design.",
+          "image": "images/cratification/enas/uiuxinstructor.jpeg"
+        },
+         {
+          "name": "PixelSite Web Development Competition",
+          "issuer": "IEEE & PixelSite",
+          "year": "2025",
+          "description": "Won 1st place nationwide in the PixelSite Web Development Competition, recognizing excellence in web development and project execution.",
+          "image": "images/cratification/enas/pixelsite2025.jpeg"
+        },
+    
+        {
+          "name": "NASA Space Apps Challenge – Galactic Problem Solver",
+          "issuer": "NASA Space Apps Challenge",
+          "year": "2025",
+          "description": "Recognized as a Galactic Problem Solver for outstanding participation and contribution to solving global challenges through innovation.",
+          "image": "images/cratification/enas/nasa2025.jpeg"
+        },
+        {
+          "name": "Cyber Warriors Training",
+          "issuer": "National Cyber Security Center of Jordan",
+          "year": "2024",
+          "description": "Successfully completed the Cyber Warriors (CTF) Training, an intensive 40-hour cybersecurity program.",
+          "image": "images/cratification/enas/ctf.jpeg"
+        },
+        {
+          "name": "Research Certificate",
+          "year": "",
+          "description": "Certificate of completion recognizing participation in a research-related program.",
+          "image": "images/cratification/enas/reserch.jpeg"
+        },
+        {
+          "name": "Advanced Microsoft Excel",
+          "issuer": "Masna3 Tech",
+          "year": "2026",
+          "description": "Successfully completed 30 hours of advanced Microsoft Excel training.",
+          "image": "images/cratification/enas/exellmasna.jpeg"
+        },
+        {
+          "name": "Frontend Development Training",
+          "issuer": "Masna3 Tech",
+          "year": "2026",
+          "description": "Successfully completed 30 hours of Frontend Development training.",
+          "image": "images/cratification/enas/frontendmasna.jpeg"
+        },
+        {
+          "name": "Full Stack ASP.NET Core MVC Training",
+          "issuer": "Masna3 Tech",
+          "year": "2026",
+          "description": "Successfully completed 100 hours of Full Stack ASP.NET Core MVC training.",
+          "image": "images/cratification/enas/fullstackmasna.jpeg"
+        },
+        {
+          "name": "Database (SQL) Training",
+          "issuer": "Masna3 Tech",
+          "year": "2026",
+          "description": "Successfully completed 30 hours of SQL and database training.",
+          "image": "images/cratification/enas/database.jpeg"
+        }
+        
+       
+
+      ]
+    },
+     "omer": {
+      "teamLabel": "Head of Back End",
+      "name": "Omar Mohammad",
+      "role": "Head of Back End",
+      "bio": "Head of Backend Development at XO for Software, overseeing backend architecture and development while leveraging expertise in ASP.NET MVC, Web API, and SQL Server. Also leads backend training initiatives, mentoring students and developing their technical skills.",
+      "photo": "images/member_xo/omer.png",
+      "email": " omar.tsr05@gmail.com",
+      "linkedin":"https://www.linkedin.com/in/omar-almahrouqe/",
+      "education": [
+        {
+          "institution": "The University of Jordan",
+          "degree": "Computer Science",
+          "period": "2023 – 2027"
+        }],
+
+
+      "projects":[
+          {
+            "title": "Companies Platform",
+            "description": "An ASP.NET MVC platform bringing companies across Jordan together, featuring company profiles, search, filtering, and user interaction capabilities.",
+            "image": "images/projescts/companies_platform.png"
+          },
+          {
+            "title": "Accessible Tourism Platform",
+            "description": "A tourism platform designed to help people with disabilities explore accessible destinations across Jordan through location-based filtering and accessibility information.",
+            "image": "images/projescts/accessible_tourism.png"
+          },
+          {
+            "title": "Agriculture & Weather Support System",
+            "description": "A web-based system that analyzes weather conditions and provides insights to help farmers plan agricultural activities and determine suitable planting times.",
+            "image": "images/projescts/agriculture_weather.png"
+          },
+          {
+            "title": "University of Jordan Website",
+            "description": "Contributed to developing a website for the University of Jordan under the supervision of the Vice Dean, gaining experience in professional web development.",
+            "image": "images/projescts/university_of_jordan.png"
+          }
+        ],
+         "events": [
+          
+       {
+          "name": "XO Nexus 2026",
+          "description": "Contributed to organizing XO Nexus 2026 and participated as a panel moderator in a discussion on digital transformation and the role of AI in shaping jobs and the future of the labor market.",
+          "role": "Event Organizer · Panel Host ",
+          "date": "7/NOV/2026",
+          "image": "../images/Ashivements/events/omerspeaker.png"
+        },   
+        {
+          "name": "PixelSite Competition 2026 – Judge",
+          "description": "Served as a judge across the first,and  second,  stages of PixelSite 2026, evaluating participants’ projects and assessing their creativity, design quality, and technical implementation.",
+          "role": "Judge",
+          "date": "2026",
+          "image": "../images/Ashivements/events/pixelsite2026.jpeg"
+        },
+        {
+          "name": "NASA Space Apps Challenge 2026",
+          "description": "Provided technical support and guidance to participants throughout the NASA Space Apps Challenge in Amman and Aqaba. Additionally, delivered an online API workshop.",
+          "role": " Technical Support ,API Workshop Instructor",
+          "date": "14/NOV/2026",
+          "image": "../images/Ashivements/events/teamnasa2026.png"
+        },
+     
+        {
+          "name": "Full Stack Developer Workshop – University of Jordan",
+          "description": "Delivered a three-week Full Stack Development workshop at the University of Jordan, providing hands-on training and introducing students to core web development technologies. The workshop attracted over 100 student participants.",
+          "role": "Workshop Instructor · Full Stack Development",
+          "date": "3–14/MAY/2026",
+          "image": "../images/Ashivements/events/juworkshop.jpeg"
+        },
+      
+       
+        {
+          "name": "Career & Job Market Workshop",
+          "description": "Delivered a workshop exploring the job market, career opportunities, and the skills needed to prepare for professional life.",
+          "role": "Workshop Instructor",
+          "date": "Feb/2026",
+          "image": "../images/Ashivements/events/career_workshop.jpeg"
+        },
+       
+        {
+          "name": "SME X AI Conference 2025",
+          "description": "Participated in the SME X AI Conference 2025, connecting with industry professionals, exchanging insights, and exploring opportunities in AI and entrepreneurship.",
+          "role": "Conference Participant · XO for Software Representative",
+          "date": "2025",
+          "image": "../images/Ashivements/events/smex_ai_conference.jpg"
+        }
+      ],
+       "competitions": [
+        {
+          "name": "Ana Osarec Competition 2026 –Central Region|  1st Place ",
+          "description": "Achieved 1st place in the Central Region at the Ana Osarec Competition 2026, recognizing the team's innovation and project development efforts.",
+          "result": "2026",
+          "image":"../images/Ashivements/comp/anaasharek.jpeg"
+        }
+      ],
+      "certifications": [
+       
+        {
+          "name": "Full Stack Development Workshop Instructor",
+          "issuer": "University of Jordan",
+          "year": "2026",
+          "description": "Delivered an in-person Full Stack Development workshop at the University of Jordan, providing practical web development training to over 100 students.",
+          "image": "images/cratification/omer/webinstructor.jpeg"
+        }
+      ]
+             
+     },
+     "leen": {
+      "teamLabel": "PR Leader",
+      "name": "Leen Al kilani",
+      "role": "Public Relation Leader",
+      "bio": "I am an Industrial Engineering student at the University of Jordan with a strong interest in Project Management, Operations, and Business Development. I am passionate about transforming ideas into well-structured plans, coordinating teams, and delivering projects that create measurable impact",
+      "photo": "images/member_xo/leen.png",
+      "linkedin":"https://www.linkedin.com/in/leen-kilani1?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+      "education": [
+        {
+          "institution": "The University of Jordan",
+          "degree": "Industrial engineeringe",
+          "period": "2023 – 2028"
+        }],
+          "projects":
+            [
+              {
+                "title": "Material Analysis for Pacemaker",
+                "description": "Conducted a study on material selection and properties for cardiac implants, focusing on identifying suitable materials for pacemaker applications.",
+                "image": "../images/projescts/material_analysis_pacemaker.png"
+              }
+            ],
+
+         "events": [
+          {
+            "name": "XO Nexus 2026",
+            "description": "Served as the Master of Ceremonies (MC) for XO Nexus 2026, leading the event program and coordinating PR activities.",
+            "role": "MC · PR Coordinator",
+            "date": "7/NOV/2026",
+            "image": "../images/Ashivements/events/leenmc.png"
+          },
+           {
+          "name": "TV Interview – Al Hayat TV",
+          "description": "Appeared in a televised interview on Al Hayat TV to discuss XO Nexus and its role in connecting university students and graduates with the job market through professional networking, training opportunities, and employment pathways for both students and graduates.",
+          "role": "TV Interview Guest · XO Nexus Representative",
+          "date": "5/NOV/2026",
+          "image": "../images/Ashivements/events/hayattv.jpeg"
+        },
+         {
+          "name": "The Vision Wave – GDG HTU",
+          "description": "Represented XO for Software through a dedicated booth, showcasing the company and engaging with attendees interested in technology and innovation.",
+          "role": "Company Representative · Booth Representative",
+          "date": "2026",
+          "image": "../images/Ashivements/events/wave.png"
+        }
+     
+      ],
+
+      "certifications": [ 
+       {
+          "name": "XO Nexus 2026 – Certificate of Appreciation",
+          "issuer": "XO for Software",
+          "year": "2026",
+          "description": "Certificate of Appreciation recognizing valuable contributions, dedication, and support in organizing and ensuring the success of XO Nexus 2026.",
+          "image": "images/cratification/leen/xonexus.jpg"
+        }
+       ]
+             
+     },"yousef": {
+      "teamLabel": "Back End Devloper",
+      "name": "Yousef Alawar",
+      "role": " Back End Devloper",
+      "bio": "Back-End Developer specializing in PHP with experience in building server-side logic, handling databases, and developing dynamic web applications. Strong background in computer science, problem-solving, and writing clean, maintainable code.",
+      "photo": "images/member_xo/yousef.png",
+      "email": " Yousefalawar777@gmail.com",
+      "linkedin":" https://www.linkedin.com/in/yousef-alawar-09bb2437b?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "education": [
+        {
+          "institution": "Zarqa University",
+          "degree": "Computer Science",
+          "period": "2023 – 2027"
+        }],
+
+
+      "projects":[
+        {
+          "title": "XO Workshop Platform",
+          "description": "A training platform developed to manage and showcase workshops and simplify the registration process. Responsible for backend development.",
+          "image": "../images/projescts/xoworkshops.png"
+        }
+        ],
+         "events": [
+       {
+          "name": "XO Nexus 2026",
+          "description": "Organized XO Nexus 2026, contributing to event planning and coordination to ensure a successful event.",
+          "role": "Event Organizer  ",
+          "date": "7/NOV/2026",
+          "image": "../images/Ashivements/events/yousef1.png"
+        }
+     
+      ],
+
+      "certifications": [ 
+        {
+          "name": "Python Essentials 1",
+          "issuer": "Cisco Networking Academy & OpenEDG Python Institute",
+          "year": "2026",
+          "description": "Statement of Achievement in Python Essentials 1, demonstrating foundational knowledge of Python programming.",
+          "image": "images/cratification/yousef/python_essentials_1.jpeg"
+        },
+        {
+          "name": "Python Essentials 2",
+          "issuer": "Cisco Networking Academy & OpenEDG Python Institute",
+          "year": "2026",
+          "description": "Statement of Achievement in Python Essentials 2, demonstrating further proficiency in Python programming.",
+          "image": "images/cratification/yousef/python_essentials_2.jpeg"
+        },
+        {
+          "name": "Introduction to Career Paths in the Job Market",
+          "issuer": "XO for Software in Cooperation with Wizdow",
+          "year": "2025",
+          "description": "Certificate of Attendance for participating in an introduction to career paths and opportunities in the job market.",
+          "image": "images/cratification/yousef/career_paths.jpeg"
+        }
+
+      ]
+             
+     },
+     "jude": {
+  "teamLabel": "Data Analyst",
+  "name": "Jude Naimat",
+  "role": "Data Analyst · Data Analysis Instructor · UI/UX Designer · Head of Sales",
+  "bio": "Data Analyst, Data Analysis Instructor, and UI/UX Designer at XO for Software, with experience in data analysis, machine learning, and creating data-driven insights. Also leads sales activities, combining technical expertise with communication and business development.",
+  "photo": "images/member_xo/jude.png",
+  "email": "judenaimat34@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/judenaimat",
+  "education": [
+    {
+      "institution": "The University of Jordan",
+      "degree": "Artificial Intelligence",
+      "period": "2025 – 2029 (Expected)"
+    }
+  ],
+  "projects": [
+  
+    {
+      "title": "Fake vs. Real News Detection",
+      "description": "Developed an independent machine learning project to classify news articles as real or fake, involving dataset analysis, visualization, NLP text preprocessing, and classification modeling.",
+      "image": "images/projescts/jude/fake_news_detection.png"
+    },
+    {
+      "title": "Jordan Climate Change Tracker",
+      "description": "Developed a Python-based data analysis project using NASA POWER records to examine temperature and rainfall trends near Amman through data cleaning, statistical analysis, and visualization.",
+      "image": "images/projescts/jude/climate_change_tracker.png"
+    },
+    {
+      "title": "Workshop Capstone Project",
+      "description": "Designed and delivered a nine-hour data analysis workshop, guiding participants through exploratory data analysis, pattern identification, and data visualization to generate meaningful insights.",
+      "image": "images/projescts/jude/workshop_capstone.png"
+    },
+    {
+      "title": "Real Estate Price Prediction",
+      "description": "Built a machine learning model to estimate property prices by preparing datasets, training and comparing regression models, and evaluating prediction accuracy using regression metrics.",
+      "image": "images/projescts/jude/real_estate_prediction.png"
+    }
+  ],
+  "events": [
+     {
+          "name": "XO Nexus 2026",
+          "description": "Led the event’s visual identity as Design Team Leader, overseeing the creative direction and design of all branding materials, social media posts, and printed assets. Also hosted an engaging panel discussion on digital transformation and the impact of AI on the future of work and the job market.",
+          "role": "Design Team Leader · Panel Host ",
+          "date": "7/NOV/2026",
+          "image": "../images/Ashivements/events/judepanel.png"
+        },
+        {
+          "name": "NASA Space Apps Challenge 2026",
+          "description": "Provided technical support and guidance to participants throughout the NASA Space Apps Challenge in Amman and Aqaba. Additionally, delivered a Data Analysis workshop introducing participants to data analysis techniques and practical applications.",
+          "role": "Technical Support · Data Analysis Workshop Instructor",
+          "date": "2026",
+          "image": "../images/Ashivements/events/teamnasa2026.png"
+        },
+        {
+          "name": "IEEE Day – Al-Balqa Applied University",
+          "description": "Represented XO for Software at the company booth, engaging with students, introducing XO’s services and programs, and highlighting training, internship, and career opportunities.",
+          "role": "Company Representative · Booth Representative",
+          "date": "2026",
+          "image": "../images/Ashivements/events/ieeeday.jpeg"
+        },
+        {
+          "name": "The Vision Wave – GDG HTU",
+          "description": "Represented XO for Software through a dedicated booth, showcasing the company and engaging with attendees interested in technology and innovation.",
+          "role": "Company Representative · Booth Representative",
+          "date": "2026",
+          "image": "../images/Ashivements/events/wave.png"
+        }
+  ],
+  "certifications": [
+    {
+      "name": "Fundamentals of Deep Learning",
+      "issuer": "NVIDIA",
+      "year": "2026",
+      "description": "Completed training in the fundamentals of deep learning, covering core concepts and techniques.",
+      "image": "images/cratification/jude/fundamentals_deep_learning.png"
+    },
+    {
+      "name": "Web Development",
+      "issuer": "HTUx",
+      "year": "2024",
+      "description": "Certificate in Web Development.",
+      "image": "images/cratification/jude/web_development.png"
+    },
+    {
+      "name": "Desktop Applications",
+      "issuer": "HTUx",
+      "year": "2024",
+      "description": "Certificate in Desktop Applications development.",
+      "image": "images/cratification/jude/desktop_applications.png"
+    },
+    {
+      "name": "SQL & Database",
+      "issuer": "HTUx",
+      "year": "2024",
+      "description": "Certificate in SQL and database fundamentals.",
+      "image": "images/cratification/jude/sql_database.png"
+    },
+    {
+      "name": "Coding Like a Pro",
+      "issuer": "HTUx",
+      "year": "2024",
+      "description": "Certificate recognizing completion of the Coding Like a Pro program.",
+      "image": "images/cratification/jude/coding_like_a_pro.png"
+    },
+    {
+      "name": "Introduction to Python",
+      "issuer": "HTUx",
+      "year": "2024",
+      "description": "Certificate in introductory Python programming.",
+      "image": "images/cratification/jude/introduction_python.png"
+    },
+    {
+      "name": "Python Power-Up: Mastering Coding with Replit",
+      "issuer": "Al Hussein Technical University (HTU)",
+      "year": "2024",
+      "description": "Completed Python Power-Up training focused on developing programming skills using Replit.",
+      "image": "images/cratification/jude/python_powerup.png"
+    },
+    {
+      "name": "ASP.NET (MVC)",
+      "issuer": "The Hope International Company",
+      "year": "2023",
+      "description": "Completed training in ASP.NET MVC web application development.",
+      "image": "images/cratification/jude/aspnet_mvc.png"
+    },
+    {
+      "name": "AI Diploma",
+      "issuer": "Talal Abu-Ghazaleh Knowledge Center, STEAM Center & Talal Abu-Ghazaleh University College for Innovation",
+      "year": "2023",
+      "description": "Completed an AI Diploma program from January to October 2023, with certification authenticated by Jordan's Ministry of Higher Education and Scientific Research.",
+      "image": "images/cratification/jude/ai_diploma.png"
+    }
+  ]
+},
+"shaima": {
+  "teamLabel": "Mobile Developer | Building Scalable Native Android and Cross-Platform Apps ",
+  "name": "shaimaa-bushnaq",
+  "role": "Mobile Developer | Building Scalable Native Android and Cross-Platform Apps ",
+  "bio": "Mobile Developer specializing in building scalable native Android and cross-platform applications, with a focus on performance, functionality, and seamless user experiences.",
+  "photo": "images/member_xo/member.png",
+  "email": "",
+  "linkedin": "Linkedin: https://www.linkedin.com/in/shaimaa-bushnaq-9423163a0?utm_source =share_via&utm_content=profile&utm_medium=member_ios ",
+  "education": [
+    {
+      "institution": "The University of Jordan ",
+      "degree": "Computer Information Systems graduate",
+      "period": "2022–2026"
+    }
+  ],
+  "projects": [
+      {
+        "title": "ECHO – Speech Disorder Detection",
+        "description": "An AI-powered system using a hybrid CNN-BiLSTM model to detect and classify speech disorders. Contributed to model research, performance evaluation, backend architecture, and API development.",
+        "image": "../images/projescts/shaimaa/GraduationHomepage.jpg"
+      },
+      {
+        "title": "MyFlightWay – Travel App",
+        "description": "A Flutter-based travel app featuring trip planning, packing lists, weather forecasts, and airport guides, with Firebase integration and external APIs for real-time services.",
+        "image": "images/projescts/shaimaa/MyFlightWay.jpg"
+      },
+      {
+        "title": "Rieaya – Elderly Care Platform",
+        "description": "A collaborative web application supporting elderly people, contributing to healthy recipes, food substitutes, allergy information, and religious content.",
+        "image": "images/projescts/shaimaa/RieayaPlus.jpg"
+      }
+    ],
+
+  "certifications": [
+   
+  {
+    "name": "AWS Academy Graduate - Cloud Foundations",
+    "issuer": "AWS Academy",
+    "year": "2025",
+    "description": "Completed 20 hours of training in cloud computing fundamentals through the AWS Academy program.",
+    "image": "images/cratification/shaima/cloudfund.png"
+  },
+  {
+    "name": "AWS Academy Graduate - Cloud Security Foundations",
+    "issuer": "AWS Academy",
+    "year": "2025",
+    "description": "Completed 20 hours of training covering cloud security fundamentals and essential security concepts.",
+    "image": "images/cratification/shaima/cloudsecurity.png"
+  },
+  {
+    "name": "Full Stack Web Development",
+    "issuer": "Training Courses",
+    "year": "2025",
+    "description": "Completed a full-stack web development training program covering front-end and back-end development.",
+    "image": "images/cratification/shaima/Fullstackcertificate.jpg"
+  },
+  {
+    "name": "Linux Unhatched",
+    "issuer": "Cisco Networking Academy - NDG",
+    "year": "2025",
+    "description": "Successfully completed the Linux Unhatched course through the Cisco Networking Academy program.",
+    "image": "images/cratification/shaima/Linux.png"
+  },
+  {
+    "name": "Mendix Developer Certification",
+    "issuer": "Mendix",
+    "year": "2024",
+    "description": "Earned the Rapid Developer certification, demonstrating foundational knowledge and skills in the Mendix low-code development platform.",
+    "image": "images/cratification/shaima/mendexdev.png"
+  },
+  {
+    "name": "Mendix Training - Secure & Rapid Senior Developer",
+    "issuer": "POLARIS",
+    "year": "2025",
+    "description": "Completed professional training focused on secure and rapid application development using the Mendix platform.",
+    "image": "images/cratification/shaima/Mendix_training.jpg"
+  }
+
+  ]
+},
+"tala": {
+  "teamLabel": "Business Administration",
+  "name": "Tala Ibrahim",
+  "role": "Designer",
+  "bio": " Business Administration student with strong skills in marketing, social media, and photography. Passionate about creativity, continuous learning, and exploring new technologies, especially AI.",
+  "photo": "../images/member_xo/tala.png",
+  "email": "talaibrahim9@icloud.com",
+  "linkedin": "https://www.linkedin.com/in/tala-hasan-569184441?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+  "education": [
+    {
+      "institution": "The University of Jordan ",
+      "degree": "Business Administration",
+      "period": "2024-present"
+    }
+  ]
+ 
+ 
+ 
+},
+"yara": {
+  "teamLabel": "Designer",
+  "name": "Yara Alali",
+  "role": "Designer",
+  "bio": "As a Computer Science and Multimedia student at Isra University, I work in web development and focus on digital creativity, with skills in Digital Image Representation, 2D Animation, Storyboarding, and a strong interest in game development . I volunteer on the IEEE Student Branch Membership Development team to coordinate technical events and use Sign Language to support inclusive, accessible digital experiences.",
+  "photo": "../images/member_xo/yara.png",
+  "email": "Yaraalali85@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/yara-alali-592390375?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+  "education": [
+    {
+      "institution": "Al-Isra University",
+      "degree": "computer science and multimedia",
+      "period": "2024-2028"
+    }
+  ],
+  "projects": [
+    {
+      "title": "portfolio",
+      "description": "I’ve turned my CV and portfolio into an interactive experience instead of a traditional read. Along with my portfolio sections and projects, the site features Robin Game, a light game where you guide Robin running and jumping after a butterfly through a meadow. It brings together Web Development, Game UI/UX, and 2D Animation & Digital Design in one playful space.",
+      "image": "../images/projescts/portfolio.jpeg"
+    }
+  ],
+  "events": [
+   {
+      "name": "XO Nexus 2026",
+      "description": "Attended XO Nexus 2026, gaining insights and connecting with professionals and participants.",
+      "role": "Attendee",
+      "date": "2026",
+      "image": "../images/Ashivements/events/xoattends.png"
+
+    }
+  ],
+  "certifications": [
+  {
+    "name": "Python Workshop",
+    "issuer": "IEEE",
+    "year": "",
+    "description": "Certificate of Attendance for participating in a Python workshop.",
+    "image": "images/cratification/yara/pythonworkshop.jpeg"
+  },
+  {
+    "name": "Certificate of Appreciation",
+    "issuer": "IEEE",
+    "year": "",
+    "description": "Recognition of participation and contribution to IEEE activities.",
+    "image": "images/cratification/yara/ieeeiu.jpeg"
+  },
+  {
+    "name": "Pixel Site",
+    "issuer": "IEEE Student Branch",
+    "year": "",
+    "description": "Certificate of appreciation recognizing participation in IEEE Student Branch activities.",
+    "image": "images/cratification/yara/pixelsite.jpeg"
+  },
+  {
+    "name": "Cyber Workshop",
+    "issuer": "IEEE",
+    "year": "",
+    "description": "Certificate of Achievement for outstanding participation in a cybersecurity workshop.",
+    "image": "images/cratification/yara/cyberworkshop.jpeg"
+  },
+  {
+    "name": "Adobe Photoshop",
+    "issuer": "IEEE",
+    "year": "",
+    "description": "Completed a professional graphic design course focused on Adobe Photoshop.",
+    "image": "images/cratification/yara/adobephotochop.jpeg"
+  },
+  {
+    "name": "Azure Fundamentals",
+    "issuer": "Microsoft",
+    "year": "",
+    "description": "Microsoft Certified Azure Fundamentals certification.",
+    "image": "images/cratification/yara/azurefund.jpeg"
+  },
+  {
+    "name": "Data Science Essentials with Python",
+    "issuer": "Huawei ICT Academy",
+    "year": "",
+    "description": "Successfully completed the Data Science Essentials with Python course.",
+    "image": "images/cratification/yara/datascience.jpeg"
+  },
+  {
+    "name": "Power BI",
+    "issuer": "قنديل",
+    "year": "",
+    "description": "Completed a training course in Power BI and data visualization.",
+    "image": "images/cratification/yara/powerbi.jpeg"
+  },
+  {
+    "name": "International Computer Driving License",
+    "issuer": "Al Hussein Technical University",
+    "year": "2025",
+    "description": "Completed 20 training hours in the International Computer Driving License program.",
+    "image": "images/cratification/yara/computer.jpeg"
+  },
+  {
+    "name": "XO Nexus 2026",
+    "issuer": "XO For Software",
+    "year": "2026",
+    "description": "Certificate of Achievement recognizing participation in XO Nexus 2026.",
+    "image": "../images/cratification/yara/xonexus.jpeg"
+  },
+  {
+    "name": "Web Development Workshop",
+    "issuer": "Training Workshop",
+    "year": "",
+    "description": "Certificate of Participation in a Web Development Workshop.",
+    "image": "images/cratification/yara/webdevlop.jpeg"
+  }
+]
+},
+"zaid": {
+  "teamLabel": "Devloper",
+  "name": "Zaid Mahmoud",
+  "role": "Devloper",
+  "bio": "Motivated Computer Science student passionate about software development, problem-solving, and continuous learning. Always eager to explore new technologies and improve my technical skills.",
+  "photo": "../images/member_xo/zaid.png",
+  "email": "zaidosama475@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/zaid-mahmoud-5427773aa/",
+  "education": [
+    {
+      "institution": "Al-Balqa Applied University",
+      "degree": "Computer Science",
+      "period": "2025-present"
+    }
+  ],
+  "projects": [
+    {
+      "title": "calculator",
+      "description": "Simple calculator, my role role was design using (Xml) and  logical operation using (Java)",
+      "image": "../images/projescts/zaid/calculatior.jpeg"
+    },
+     {
+      "title": " Movie reviews website",
+      "description": "A Movie reviews website Using (Html,CSS,PHP),my Role was Developed the website's front-end using HTML and CSS, created and organized web pages, and implemented basic PHP form processing.",
+      "image": "../images/projescts/zaid/movie.jpeg"
+    },
+     {
+      "title": "Weather Animation System",
+      "description": "Developed a JavaFX application that creates an animated weather scene using graphical shapes and animations, with interactive controls to start, stop, and adjust animation speed.",
+      "image": "../images/projescts/zaid/system.jpeg"
+    }
+    
+  ],
+ "events": [
+   {
+      "name": "XO Nexus 2026",
+      "description": "Attended XO Nexus 2026, gaining insights and connecting with professionals and participants.",
+      "role": "Attendee",
+      "date": "2026",
+      "image": "../images/Ashivements/events/zaid.jpeg"
+
+    }
+  ],
+    "certifications": [
+      {
+        "name": "Introduction to Career Paths in the Job Market",
+        "issuer": "XO For Software & Wizd... ",
+        "year": "feb-2026",
+        "description": "Certificate of Attendance for participating in the Introduction to Career Paths in the Job Market session.",
+        "image": "../images/cratification/zaid/careerpath.jpeg"
+      },
+      {
+        "name": "XO Nexus 2026 – Certificate of Achievement",
+        "issuer": "XO For Software",
+        "year": "2026",
+        "description": "Certificate of Achievement awarded in recognition of dedication and participation in the XO Nexus event.",
+        "image": "../images/cratification/zaid/xonexus.jpeg"
+      }
+    ]
+},
+"noor": {
+  "teamLabel": "Video Editor",
+  "name": "Noor Bataineh",
+  "role": "Video Editor",
+  "bio": "A fourth-year Computer Science student at Hashemite University with an interest in software development, artificial intelligence, and modern technologies. Passionate about learning new technologies, developing technical skills, and working collaboratively in team environments. Currently expanding my knowledge through practical training and development courses.",
+  "photo": "../images/member_xo/noor.png",
+  "email": " noorbatainah05@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/noor-bataineh-79b45b312",
+  "education": [
+    {
+      "institution": "Hashemite University",
+      "degree": "Computer Science",
+      "period": "2023-2027"
+    }
+  ],
+  
+ 
+   "events": [
+      {
+        "name": "XO NEXUS 2026",
+        "description": "Led and supervised the photography team, coordinating event coverage and ensuring high-quality visual documentation.",
+        "role": "Photography Team Leader",
+        "date": "November 7, 2026",
+        "image": "../images/Ashivements/events/noor.png"
+      },
+       {
+          "name": "PixelSite Competition 2026 – Judge",
+          "description": "Served as a judge across the first,and second stages of PixelSite 2026, evaluating participants’ projects and assessing their creativity, design quality, and technical implementation.",
+          "role": "Judge",
+          "date": "2026",
+          "image": "../images/Ashivements/events/pixelsite2026.jpeg"
+        }
+    ]
+      
+ 
+},
+"majd": {
+  "teamLabel": "Video Editor",
+  "name": "Majd Al-Sarawe",
+  "role": "Video Editor",
+  "bio": "Creative video editor specializing in producing engaging, high-quality videos with a strong focus on storytelling, smooth transitions, and professional visual effects. Skilled at transforming raw footage into captivating visual content that captures attention and delivers impactful messages.",
+  "photo": "../images/member_xo/majd.png",
+  "linkedin": "https://www.linkedin.com/in/majd-alsarawe-887880446?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+  "education": [
+    {
+      "institution": "Hashemite University",
+      "degree": "Specialisation of management and sports training",
+      "period": "2026-present"
+    }
+  ],
+ 
+  "events": [
+      {
+      "name": "XO NEXUS 2026",
+      "description": "Contributed to the event by editing event highlight videos and creating promotional video content.",
+      "role": "Event Video Editor",
+      "date": "November 7, 2026",
+      "image": "../images/Ashivements/events/majd.png"
+    }
+  ]
+  
+},
+"nada": {
+  "teamLabel":"Designer",
+  "name": "Nada Bataineh",
+  "role": "Social media",
+  "bio": "Creative designer with a passion for aesthetics, visual creativity, and transforming ideas into meaningful designs. Focused on creating elegant, modern, and visually engaging work with attention to detail and consistency.",
+  "photo": "../images/member_xo/nada.png",
+  "linkedin": "https://www.linkedin.com/in/nada-bataineh-15bbb732a/",
+  "education": [
+    {
+      "institution": "Applied Science Private University",
+      "degree": "Marketing",
+      "period": "2024-present"
+    }
+  ],
+ 
+  "events": [
+      {
+      "name": "XO NEXUS 2026",
+      "description": "Participated in designing visual content for the event.",
+      "role": "Designer",
+      "date": "November 7, 2026",
+      "image": "../images/Ashivements/events/nada.png"
+    }
+  ]
+ 
+  
+},
+"mahmoud": {
+  "teamLabel": "HR",
+  "name": "Mahmoud",
+  "role": "HR",
+  "bio": "An ambitious HR professional focused on building strong teams, delivering practical people solutions, and supporting sustainable company growth.",
+  "photo": "../images/member_xo/mahmoud.png",
+  "email": "malmasri552@gmail.com ",
+  "linkedin": "https://www.linkedin.com/in/sanker5h?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+  "education": [
+    {
+      "institution": "Al-Hussain Bin Talal",
+      "degree": "Bachelor's Degree in Computer  Science",
+      "period": "Oct2020-Jul2024"
+    }
+  ],
+  
+  "events": [
+     {
+          "name": "SME X AI Conference 2025",
+          "description": "Participated in the SME X AI Conference 2025, connecting with industry professionals, exchanging insights, and exploring opportunities in AI and entrepreneurship.",
+          "role": "Conference Participant · XO for Software Representative",
+          "date": "2025",
+          "image": "../images/Ashivements/events/smex_ai_conference.jpg"
+        }
+  ]
+ 
+}
+
+  }
+}
