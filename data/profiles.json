@@ -1007,6 +1007,105 @@
   }
 ]
 },
+"nour": {
+  "teamLabel": "MC Official",
+  "name": "Nour Aljabali",
+  "role": "MC Official",
+  "bio": "Biomedical Engineering graduate with an interest in technology, media, and creative content. Experienced in event management, MCing, media coverage, content creation, and team coordination. Passionate about learning, communication, and contributing to innovative projects.",
+  "photo": "../images/member_xo/nour.png",
+  "email": "aljabalinour5@gmail.com",
+  "linkedin": "https://linkedin.com/in/nour-aljabali-03a4ba283",
+  "education": [
+    {
+      "institution": "Biomedical Engineering",
+      "degree": "The Hashemite University",
+      "period": "2021–2026"
+    }
+  ],
+   "events": [
+     {
+          "name": "TEDxHU26",
+          "description": "Led the Marketing & Media team at TEDxHU 2026, overseeing the event's marketing direction, communication, and media presence. Contributed to shaping the event's identity and bringing its vision, ATHAR, to life through strategic marketing and creative media efforts. ",
+          "role": "Head of Marketing &Media  ",
+          "date": "26.04.2026 ",
+          "image": "../images/Ashivements/events/nour/tedx.png"
+        },
+        {
+          "name": "MediVerse 3",
+          "description": "PLed the Media Team, overseeing media coverage and content coordination, while serving as the Master of Ceremonies (MC), hosting the event and engaging with the audience throughout the experience.",
+          "role": "Head of Media & MC ",
+          "date": "SEP.2026 ",
+          "image": "../images/Ashivements/events/nour/mediverse3.png"
+        },
+        {
+          "name": "NASA Space Apps Challenge 2026",
+          "description": "Served as the Master of Ceremonies (MC), hosting the event, introducing speakers, announcing winners, and engaging with attendees throughout the event.",
+          "role": "MC (Master of Ceremonies) ",
+          "date": "14-15/NOV/2026",
+          "image": "../images/Ashivements/events/nour/nasa2026.png"
+        },
+        {
+          "name": "Gaming Centre Tournament ",
+          "description": "Served as the MC for the Gaming Centre Tournament, held under the patronage of His Royal Highness Prince Omar bin Faisal, hosting the event and engaging with attendees throughout the tournament.",
+          "role": "MC (Master of Ceremonies)",
+          "date": "sep/2026",
+          "image": "../images/Ashivements/events/nour/gamingcenter.png"
+        },
+        {
+          "name": "P.L.A.Y. – The Demo Day by Manzel",
+          "description": "Served as the Master of Ceremonies (MC) for P.L.A.Y. Demo Day, celebrating emerging talent, showcasing innovative gaming projects, and highlighting the growth of Jordan's gaming community. Hosted the event and guided the audience throughout the program.",
+          "role": "MC (Master of Ceremonies)",
+          "date": "DEC/2026",
+          "image": "../images/Ashivements/events/nour/play.png"
+        },
+        {
+          "name": "TECH CONNECT 2026",
+          "description": "Contributed to the media coverage of Tech Connect's second edition, documenting key event activities, challenges, and highlights while capturing the experience of 20+ tech content creators from across the MENA region.",
+          "role": "media coverage team",
+          "date": "DEC/2026",
+          "image": "../images/Ashivements/events/nour/jc.png"
+        },
+        {
+          "name": " Jordan Esports Federation ",
+          "description": "Contributed to the media coverage of the Schools Esports Tournament, organized by the Jordan Esports Federation, capturing key moments and documenting the competition and activities throughout the event.",
+          "role": "media coverage team,Content Creator",
+          "date": "Oct/2026",
+          "image": "../images/Ashivements/events/nour/jep.png"
+        },
+        {
+          "name": "MediVerse Congress 2025",
+          "description": "Contributed to the event's social media coverage as part of the organizing team, presented the MD speech, and represented the congress in a media interview on Amman TV, discussing the event and its debate on medicine and technology.",
+          "role": "Social Media Team & MD Speech Presenter ",
+          "date": "SEP.2026 ",
+          "image": "../images/Ashivements/events/nour/mediverse2.png"
+        }
+  ],
+   "certifications": [
+  {
+    "name": "Biomedical Electronics",
+    "issuer": "IEEE EMBS HU Chapter",
+    "year": "2025",
+    "description": "Successfully completed the Biomedical Electronics course organized by IEEE EMBS HU Chapter.",
+    "image": "images/cratification/nour/arduino.jpg"
+  },
+  {
+    "name": "Advanced Medical Devices Course",
+    "issuer": "IEEE EMBS HU Chapter",
+    "year": "",
+    "description": "Successfully completed the Advanced Medical Devices Course, covering specialized topics in medical devices (12 educational hours).",
+    "image": "images/cratification/nour/medical_devices.jpg"
+  },
+  {
+    "name": "Introduction to Programming Using Python",
+    "issuer": "LST Training Workshops",
+    "year": "2024",
+    "description": "Successfully completed the Introduction to Programming Using the Python Language training workshop.",
+    "image": "images/cratification/nour/python.jpg"
+  }
+]
+ 
+},
+
 "zaid": {
   "teamLabel": "Devloper",
   "name": "Zaid Mahmoud",
